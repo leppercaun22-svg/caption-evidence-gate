@@ -1,6 +1,6 @@
-# Caption Evidence Gate — private challenge candidate
+# Caption Evidence Gate — open-source Knowledge Pack
 
-Three independent, original, portable workflow notes for preventing silent errors in video caption handoffs: TRIM-CLOCK (source/clip timing origin), TEXT-DELTA (meaning, numbers, negation), DELIVERY-PROOF (actual rendered evidence and release state). All examples synthetic; no client or studio assets, private data, copyrighted music, or account credentials. Not published, not licensed publicly, not entered into the contest. Proposed Apache-2.0 release requires owner approval.
+Three independent, original, portable workflow notes for preventing silent errors in video caption handoffs: TRIM-CLOCK (source/clip timing origin), TEXT-DELTA (meaning, numbers, negation), DELIVERY-PROOF (actual rendered evidence and release state). All examples synthetic; no client or studio assets, private data, copyrighted music, or account credentials. Published under the Apache-2.0 license (see LICENSE) and entered into the Knolo Open-Source Challenge on December 24, 2026 (submission: https://github.com/HiveForensics-AI/knolo-core/issues/294#issuecomment-8043584552). Built with AI assistance under Leppswares.
 
 ## Verified demonstration
 - Knolo CLI 6.2.11, box 0.1.2 and MCP 0.2.4 (exact dependencies in tooling); local build and verify succeeded.
@@ -23,4 +23,4 @@ The three receipts and their original verification/citation outputs are included
 - Challenge: https://github.com/HiveForensics-AI/knolo-core/issues/294
 - Pack mount: https://github.com/HiveForensics-AI/knolo-core/blob/main/docs/guides/pack-share-mount.md
 - Receipt verification: https://github.com/HiveForensics-AI/knolo-core/blob/main/docs/guides/receipt-bundle.md
-- Public contest deadline December 28; five places ($400/$250/$150/$100/$100), judged competitive prize, no guarantee. Before submission confirm public open-source licensing, safe existing account and payout identity with owner; no fee or private transcript sharing. Keep paid service leads first.
+- Public contest deadline December 28; five places ($400/$250/$150/$100/$100), judged competitive prize, no guarantee. Judging follows the December 28 deadline; no prize or payout is confirmed. No fee was paid and no private data was shared for this entry.
